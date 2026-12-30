@@ -81,5 +81,14 @@
   },
   "templates": {
     "default": "default"
+  },
+  "custom": {
+    "styles": [
+      "assets/css/custom.css",
+      "assets/css/editorial.css"
+    ],
+    "scripts": [
+      "assets/js/custom.js"
+    ]
   }
 }

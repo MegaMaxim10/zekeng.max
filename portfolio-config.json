@@ -90,5 +90,18 @@
     "scripts": [
       "assets/js/custom.js"
     ]
+  },
+  "seo": {
+    "siteUrl": "https://zekeng-max.vercel.app",
+    "defaultImage": "/assets/images/profile/zekeng.jpeg",
+    "organizationName": "ZEKENG NDADJI Milliam Maxime",
+    "sameAs": [
+      "https://github.com/MegaMaxim10",
+      "https://www.linkedin.com/in/ndadjimilliam/",
+      "https://x.com/Maxmil10",
+      "https://www.researchgate.net/profile/Milliam-Zekeng-Ndadji",
+      "https://orcid.org/0000-0002-0417-5591",
+      "https://scholar.google.com/citations?user=KtPSgGYAAAAJ"
+    ]
   }
 }

@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "id": "hsm-erasmus-mobility-iew-2026",
+    "title": "Two Weeks at Hochschule Schmalkalden: Erasmus+ Mobility and the 16th International Engineering Week",
+    "description": "From 29 November to 12 December 2026, Prof. Mathurin Soh and I represented the University of Dschang at Hochschule Schmalkalden, Germany, under the Erasmus+ KA171 programme, during the 16th International Engineering Week: round tables with partner universities, a Study Fair, laboratory visits and many conversations about cooperation.",
+    "image": "assets/images/activities/hsm-iew-2026/study-fair-uds-stand.jpeg",
+    "language": "en",
+    "version": "1.0",
+    "status": "published",
+    "slugFromTitle": true,
+    "publishedTime": "2026-12-30T10:00:00+01:00",
+    "lastUpdated": "2026-12-30",
+    "tags": [
+      "erasmus-plus",
+      "hochschule-schmalkalden",
+      "international-engineering-week",
+      "university-of-dschang",
+      "international-cooperation",
+      "student-mobility"
+    ]
+  },
+  "header": {
+    "title": "Two Weeks at Hochschule Schmalkalden: Erasmus+ Mobility and the 16th International Engineering Week",
+    "lead": "From 29 November to 12 December 2026, Prof. Mathurin Soh and I stayed at Hochschule Schmalkalden (HSM), in Thuringia, under an Erasmus+ KA171 staff mobility. Our visit coincided with the 16th International Engineering Week, an event that brings together students, professors and partner universities from several continents. This note reports on what we did there and on what the visit means for the partnership between our two universities.",
+    "image": {
+      "src": "assets/images/activities/hsm-iew-2026/hsm-campus-sign.jpeg",
+      "alt": "At the entrance of the Hochschule Schmalkalden campus"
+    }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "A Partnership Built Around Students"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "The cooperation between the [b]University of Dschang[/b] (UDs) and [b]Hochschule Schmalkalden[/b] did not begin with this visit. Since 2024, ten students of our university have spent a semester in Schmalkalden: four in computer science and four in economics in 2024/25, then two in computer science in 2026. Their experience, and the way they were received, prepared the ground for a staff mobility in the opposite direction."
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "Our mobility was funded by the [b]Erasmus+ KA171[/b] programme (international mobility with partner countries) and coordinated by the International Office of HSM. It was planned around the [b]International Engineering Week (IEW)[/b], which students of the Faculty of Mechanical Engineering have organised every December since 2011. During one week, professors from partner institutions give lectures in English, and Bachelor students can earn 2.5 ECTS credits by passing an optional examination at the end of the week."
+      }
+    },
+    {
+      "type": "table",
+      "data": {
+        "compact": true,
+        "headers": [
+          "Item",
+          "Details"
+        ],
+        "rows": [
+          [
+            "Programme",
+            "Erasmus+ KA171 staff mobility"
+          ],
+          [
+            "Host institution",
+            "Hochschule Schmalkalden, University of Applied Sciences, Thuringia, Germany"
+          ],
+          [
+            "Mobility period",
+            "29 November to 12 December 2026"
+          ],
+          [
+            "Framework event",
+            "16th International Engineering Week, 7 to 11 December 2026"
+          ],
+          [
+            "Delegation",
+            "Prof. Mathurin Soh (Associate Professor) and Dr Milliam Maxime Zekeng Ndadji (Senior Lecturer), Department of Mathematics and Computer Science, University of Dschang"
+          ],
+          [
+            "Main activities",
+            "Who is Who round tables, Study Fair, meetings with partner universities, laboratory visits, IEW programme"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "Presenting the University of Dschang to Partner Universities"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "The core of the second week was a series of [b]Who is Who round tables[/b], held from 8 to 10 December, in which the partner universities of HSM introduced themselves to one another. The organisers asked each delegation to be as direct as possible, with no more than five slides. Prof. Soh and I therefore built a short joint presentation that answered three questions: where the University of Dschang is, what it offers, and what we can do together."
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "We started with two maps locating Dschang in Africa and in Cameroon, about 5,000 km south of Schmalkalden. We then described a public and bilingual (French and English) university created in 1993 and rooted in agronomy, which now counts about 38,000 students, 700 lecturers and eight establishments spread over several regions of Cameroon. We also mentioned its standing in international rankings, where it is placed first among the universities of Central Africa, as reported in the 2026 institutional evaluation conducted for CAMES. The last slides were devoted to our department, to the students already sent to Schmalkalden, and to cooperation proposals formulated as open questions to our hosts."
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "One session included a short exercise that I found particularly useful: each university had to state, in one sentence each, its main characteristic, the main obstacle it faces, and what it is currently working on. Reducing an institution to three sentences forces clarity, and it made the profiles of the different universities easy to compare."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "A Cameroonian Stand at the Study Fair"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "On [b]8 December[/b], from 2 pm to 4 pm, the [b]Study Fair[/b] in Building H gave HSM students the opportunity to meet the partner universities. We held a stand for the University of Dschang, with a tri-fold brochure, a table tent, an interest sheet for students who wished to be contacted, a short quiz card on Cameroon and the university, and a photo loop running on a laptop. Our aim was to give HSM students concrete information on studying in Dschang."
+      }
+    },
+    {
+      "type": "media-image",
+      "data": {
+        "src": "src/assets/images/activities/hsm-iew-2026/study-fair-uds-stand.jpeg",
+        "alt": "The University of Dschang stand at the Study Fair of Hochschule Schmalkalden",
+        "legend": "The University of Dschang stand at the Study Fair, 8 December 2026.",
+        "zoom": true
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "Conversations About Cooperation"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "Beyond the scheduled sessions, much of the value of the visit came from informal conversations with colleagues of HSM and with the delegations of other partner universities, during breaks, visits and dinners. We had prepared a short internal guide for these conversations, with concrete examples of what each side could bring. The topics we put on the table were the following:"
+      }
+    },
+    {
+      "type": "list",
+      "data": {
+        "items": [
+          "[b]Student exchange[/b]: consolidating the flow of students from Dschang to Schmalkalden in computer science and economics, and exploring the reverse direction.",
+          "[b]Staff mobility and teaching[/b]: guest lectures, including online lectures for our students in Dschang, and short teaching stays in both directions.",
+          "[b]Research[/b]: joint supervision of Master theses and joint publications in software engineering, artificial intelligence and operations research.",
+          "[b]Funding[/b]: Erasmus+ mobility and capacity building, and DAAD programmes that support cooperation between German and African universities."
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "Laboratories and Engineering Culture"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "The IEW is organised by the Faculty of Mechanical Engineering, and the visit gave us a close look at how engineering is taught at a university of applied sciences: through laboratories where students work on the same industrial equipment they will meet in companies. We saw robotic cells built around industrial robot arms, mobile service robots and immersive technologies. For a department like ours, where practical equipment remains limited, these visits were instructive."
+      }
+    },
+    {
+      "type": "layout-row",
+      "data": {
+        "rows": [
+          {
+            "components": [
+              {
+                "type": "media-image",
+                "data": {
+                  "src": "src/assets/images/activities/hsm-iew-2026/industrial-robotics-lab.jpeg",
+                  "alt": "Industrial robot arm in a laboratory",
+                  "legend": "An industrial robotic cell used for teaching.",
+                  "zoom": true
+                }
+              },
+              {
+                "type": "media-image",
+                "data": {
+                  "src": "src/assets/images/activities/hsm-iew-2026/service-robot-with-prof-soh.jpeg",
+                  "alt": "Prof. Mathurin Soh and Dr Zekeng Ndadji beside a mobile service robot",
+                  "legend": "With Prof. Mathurin Soh beside a mobile service robot.",
+                  "zoom": true
+                }
+              },
+              {
+                "type": "media-image",
+                "data": {
+                  "src": "src/assets/images/activities/hsm-iew-2026/mixed-reality-lab.jpeg",
+                  "alt": "Dr Zekeng Ndadji wearing a mixed-reality headset in a computer laboratory",
+                  "legend": "Trying a mixed-reality headset.",
+                  "zoom": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "Thuringia Beyond the Campus"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "The IEW is also a social event, and its programme gave participants many occasions to meet. We took part in the visits organised for participants, including a descent into the [b]Merkers adventure mine[/b], a former potash mine that is now a mining museum, and evenings with professors from the partner institutions. Schmalkalden itself, a small historic town covered in snow for part of our stay, offered a quiet and welcoming setting for all of this."
+      }
+    },
+    {
+      "type": "layout-row",
+      "data": {
+        "rows": [
+          {
+            "components": [
+              {
+                "type": "media-image",
+                "data": {
+                  "src": "src/assets/images/activities/hsm-iew-2026/merkers-mine-visit.jpeg",
+                  "alt": "Visitors wearing helmets in the Merkers adventure mine",
+                  "legend": "Underground at the Merkers adventure mine.",
+                  "zoom": true
+                }
+              },
+              {
+                "type": "media-image",
+                "data": {
+                  "src": "src/assets/images/activities/hsm-iew-2026/faculty-dinner.jpeg",
+                  "alt": "Dinner with professors from partner universities",
+                  "legend": "An evening with professors from partner universities.",
+                  "zoom": true
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "On 4 December, the mobility also allowed me to visit the Software Engineering group of Prof. Jan Oliver Ringert at Bauhaus-Universität Weimar. That visit is described in a separate note."
+      }
+    },
+    {
+      "type": "link",
+      "data": {
+        "label": "Read the note on the research visit to Weimar",
+        "url": "{{basePath}}/1-news/5/research-visit-to-the-software-engineering-group-at-bauhaus-universitat-weimar.html"
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "What Comes Next"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "A mobility of two weeks is short, and its value will be measured by what follows. Our priorities are to keep in touch with the colleagues and partner universities we met, to turn the cooperation topics discussed into specific proposals, and to prepare the next generation of students who will apply for a semester in Schmalkalden. We will also share what we learnt about laboratory-based teaching with our colleagues in Dschang."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "Acknowledgements"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "We are grateful to the International Office of Hochschule Schmalkalden, in particular to Dr Paul Voerkel for the organisation of the round tables and the Study Fair and to Ms Gloria Valencia for the management of our mobility, to the student team of the International Engineering Week for their work, to the Faculty of Mechanical Engineering and the colleagues who welcomed us in their laboratories, and to the delegations of the partner universities for the conversations we shared."
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "At the University of Dschang, we thank the Rector, Prof. Roger Tsafack Nanfosso, for authorising this mobility; Prof. Télesphore Benoît Nguelefack, Head of the Department of Animal Biology and contact person of our university for this mobility, for his constant support; Mr Sigurd Jennerjahn, DAAD Lecturer at the University of Dschang, for his support; and the Dean of the Faculty of Science and our colleagues of the Department of Mathematics and Computer Science. Finally, we thank Prof. Jan Oliver Ringert and his research associates Benjamin Burse and Soaibuzzaman for their welcome in Weimar, and the Erasmus+ programme of the European Union, which funded this mobility."
+      }
+    },
+    {
+      "type": "image-gallery",
+      "data": {
+        "title": "Hochschule Schmalkalden, December 2026",
+        "layout": "photo",
+        "zoom": true,
+        "carousel": true,
+        "images": [
+          {
+            "src": "src/assets/images/activities/hsm-iew-2026/hsm-campus-sign.jpeg",
+            "alt": "At the entrance of the Hochschule Schmalkalden campus",
+            "caption": "At the entrance of the campus"
+          },
+          {
+            "src": "src/assets/images/activities/hsm-iew-2026/campus-in-snow.jpeg",
+            "alt": "Dr Zekeng Ndadji on the snow-covered campus",
+            "caption": "The campus under snow"
+          },
+          {
+            "src": "src/assets/images/activities/hsm-iew-2026/study-fair-uds-stand.jpeg",
+            "alt": "University of Dschang stand at the Study Fair",
+            "caption": "Our stand at the Study Fair"
+          },
+          {
+            "src": "src/assets/images/activities/hsm-iew-2026/industrial-robotics-lab.jpeg",
+            "alt": "Industrial robotic cell",
+            "caption": "Industrial robotics laboratory"
+          },
+          {
+            "src": "src/assets/images/activities/hsm-iew-2026/service-robot-with-prof-soh.jpeg",
+            "alt": "With Prof. Mathurin Soh beside a service robot",
+            "caption": "With Prof. Mathurin Soh"
+          },
+          {
+            "src": "src/assets/images/activities/hsm-iew-2026/mixed-reality-lab.jpeg",
+            "alt": "Wearing a mixed-reality headset",
+            "caption": "Mixed reality in the laboratory"
+          },
+          {
+            "src": "src/assets/images/activities/hsm-iew-2026/merkers-mine-visit.jpeg",
+            "alt": "Merkers adventure mine",
+            "caption": "Merkers adventure mine"
+          },
+          {
+            "src": "src/assets/images/activities/hsm-iew-2026/faculty-dinner.jpeg",
+            "alt": "Dinner with professors",
+            "caption": "Dinner with colleagues from partner universities"
+          }
+        ]
+      }
+    }
+  ]
+}

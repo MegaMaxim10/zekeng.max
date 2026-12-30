@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "id": "weimar-research-visit-2026",
+    "title": "Research Visit to the Software Engineering Group at Bauhaus-Universität Weimar",
+    "description": "On 4 December 2026, during my Erasmus+ mobility in Thuringia, I spent a day with the Software Engineering group of Prof. Jan Oliver Ringert at Bauhaus-Universität Weimar: a review of our ongoing work on AI and model-driven engineering, presentations of our respective research, and a first discussion of possible directions for further cooperation.",
+    "image": "assets/images/activities/weimar-research-visit-2026/with-prof-ringert-and-team.jpeg",
+    "language": "en",
+    "version": "1.0",
+    "status": "published",
+    "slugFromTitle": true,
+    "publishedTime": "2026-12-30T11:00:00+01:00",
+    "lastUpdated": "2026-12-30",
+    "tags": [
+      "research-visit",
+      "bauhaus-universitat-weimar",
+      "model-driven-engineering",
+      "artificial-intelligence",
+      "workflow-management",
+      "international-cooperation"
+    ]
+  },
+  "header": {
+    "title": "Research Visit to the Software Engineering Group at Bauhaus-Universität Weimar",
+    "lead": "On 4 December 2026, during my Erasmus+ mobility at Hochschule Schmalkalden, I travelled to Weimar to spend the day with the Software Engineering group of Prof. Jan Oliver Ringert at Bauhaus-Universität Weimar. This note describes how the day went.",
+    "image": {
+      "src": "assets/images/activities/weimar-research-visit-2026/with-prof-ringert-and-team.jpeg",
+      "alt": "With Prof. Jan Oliver Ringert and his research associates Benjamin Burse and Soaibuzzaman at Bauhaus-Universität Weimar"
+    }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "Context"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "[b]Prof. Jan Oliver Ringert[/b] has been Professor of Software Engineering at [b]Bauhaus-Universität Weimar[/b] since April 2022. His research concerns methods that help software engineers develop and maintain complex systems, with a focus on software modelling and specification languages. We have been working together on the relationship between artificial intelligence and model-driven engineering (MDE), and the Erasmus+ mobility that brought Prof. Mathurin Soh and me to Hochschule Schmalkalden, also in Thuringia, gave me the opportunity to visit his group in person."
+      }
+    },
+    {
+      "type": "table",
+      "data": {
+        "compact": true,
+        "headers": [
+          "Item",
+          "Details"
+        ],
+        "rows": [
+          [
+            "Date",
+            "4 December 2026"
+          ],
+          [
+            "Host",
+            "Prof. Dr. Jan Oliver Ringert, Software Engineering, Bauhaus-Universität Weimar"
+          ],
+          [
+            "Members of the group met",
+            "Benjamin Burse and Soaibuzzaman, research associates"
+          ],
+          [
+            "Framework",
+            "Erasmus+ KA171 staff mobility at Hochschule Schmalkalden, 29 November to 12 December 2026"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "The Day"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "Prof. Ringert welcomed me in the morning and introduced me to [b]Soaibuzzaman[/b], one of his research associates, before showing me around the group's laboratories. We then met [b]Benjamin Burse[/b], also a research associate, and the three of us had lunch together."
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "Back in Prof. Ringert's office, the two of us reviewed and discussed our [b]ongoing work on AI and model-driven engineering[/b]. This work session was, for me, the main purpose of the visit."
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "In the afternoon, the members of the group presented their current work, including research around the [b]Alloy[/b] specification language. I then presented my own research."
+      }
+    },
+    {
+      "type": "media-image",
+      "data": {
+        "src": "src/assets/images/activities/weimar-research-visit-2026/talk-title-slide.jpeg",
+        "alt": "Title slide of the research talk given at Bauhaus-Universität Weimar",
+        "legend": "Title slide of my presentation.",
+        "zoom": true
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "My Presentation"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "My talk, entitled [i]Research Overview: Formal Models, Grammar-Guided AI, and Edge Computing for Resource-Constrained Environments[/i], gave an overview of three lines of work that share a common tool, formal grammars:"
+      }
+    },
+    {
+      "type": "list",
+      "data": {
+        "items": [
+          "[b]Grammatical workflow systems[/b]: LSAWfP, a language for administrative workflow processes in which each actor sees only part of the process, together with a decentralised execution protocol and a model-driven chain from specification to code.",
+          "[b]Grammar-guided AI and model-driven engineering[/b]: SGMS (Scenario-Grounded Model Synthesis), developed with Dr Franck Bruno Tonle Noumbo, in which a language model writes scenarios from which a model is then derived and checked.",
+          "[b]Edge computing[/b]: HERCULE, published in [i]IEEE Access[/i] in 2025 with Garrik Brel Jagho Mdemaya as first author, on the placement of applications close to their users in Kubernetes-based edge infrastructures."
+        ]
+      }
+    },
+    {
+      "type": "media-image",
+      "data": {
+        "src": "src/assets/images/activities/weimar-research-visit-2026/research-trajectory-slide.jpeg",
+        "alt": "Slide presenting the three research directions",
+        "legend": "The three lines of work presented in Weimar.",
+        "zoom": true
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "Possible Directions"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "We ended the day with a discussion of possible directions for further cooperation, starting from ideas put forward by Prof. Ringert, in particular the possibility of bringing workflow management into the work of his group. These are first ideas, which we intend to explore further."
+      }
+    },
+    {
+      "type": "heading",
+      "data": {
+        "level": 2,
+        "text": "Acknowledgements"
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "I warmly thank Prof. Jan Oliver Ringert, Benjamin Burse and Soaibuzzaman for their welcome and their time. This visit was made possible by an Erasmus+ mobility at Hochschule Schmalkalden, and I am grateful to its International Office, in particular to Dr Paul Voerkel and Ms Gloria Valencia, for their support throughout the stay."
+      }
+    },
+    {
+      "type": "paragraph",
+      "data": {
+        "text": "At the University of Dschang, I thank the Rector, Prof. Roger Tsafack Nanfosso, for authorising this mobility; Prof. Télesphore Benoît Nguelefack, Head of the Department of Animal Biology and contact person of our university for this mobility, for his constant support; Mr Sigurd Jennerjahn, DAAD Lecturer at the University of Dschang, for his support; and the Dean of the Faculty of Science and my colleagues of the Department of Mathematics and Computer Science. I also thank Prof. Mathurin Soh, and the Erasmus+ programme of the European Union, which funded this mobility."
+      }
+    },
+    {
+      "type": "link",
+      "data": {
+        "label": "Read the note on the Erasmus+ mobility at Hochschule Schmalkalden",
+        "url": "{{basePath}}/1-news/4/two-weeks-at-hochschule-schmalkalden-erasmus-mobility-and-the-16th-international-engineering-week.html"
+      }
+    }
+  ]
+}

@@ -16,14 +16,14 @@ SEO metadata is generated at build time for every page.
   - `og:url`
   - `og:site_name`
   - `og:locale`
-  - `og:image`
+  - `og:image`, with `og:image:secure_url`, `og:image:type`, `og:image:width`, `og:image:height` and `og:image:alt` when the image is a local file
   - `article:published_time` (if provided)
   - `article:modified_time` (if provided)
 - Twitter:
   - `twitter:card`
   - `twitter:title`
   - `twitter:description`
-  - `twitter:image`
+  - `twitter:image` and `twitter:image:alt`
   - `twitter:site` (if configured)
 - JSON-LD:
   - `WebPage`
@@ -96,3 +96,12 @@ If page `meta.*` values contain content-reference tokens (`cfg`/`hook`), they ar
 
 If `seo.defaultImage` is omitted, the build falls back to `site.branding.favicon`.
 
+
+## Link Previews (WhatsApp, Facebook, LinkedIn, X)
+
+Messaging apps and social networks only display a preview image when `og:image` is an absolute `https://` URL. Set `seo.siteUrl` to the public address of the deployed site (without a trailing slash); the build then turns canonical, `og:url` and image paths into absolute URLs and prints a warning for every page whose social image is still relative.
+
+- Pages with `meta.publishedTime` are published with `og:type` set to `article` (override with `meta.social.type`).
+- Width, height and MIME type of local raster images (JPEG, PNG, GIF, WebP) are read at build time.
+- The alternative text comes from `meta.social.imageAlt`, then `header.image.alt`, then the page title.
+- For the best result on every platform, provide a landscape image of about 1200 x 630 pixels (ratio 1.91:1) under 300 KB through `meta.social.image`; SVG images are not displayed by these platforms.

@@ -4,6 +4,11 @@
     "title": "Research Visit to the Software Engineering Group at Bauhaus-Universität Weimar",
     "description": "On 4 December 2026, during my Erasmus+ mobility in Thuringia, I spent a day with the Software Engineering group of Prof. Jan Oliver Ringert at Bauhaus-Universität Weimar: a review of our ongoing work on AI and model-driven engineering, presentations of our respective research, and a first discussion of possible directions for further cooperation.",
     "image": "assets/images/activities/weimar-research-visit-2026/with-prof-ringert-and-team.jpeg",
+    "social": {
+      "image": "assets/images/activities/weimar-research-visit-2026/social-card.jpeg",
+      "imageAlt": "With Prof. Jan Oliver Ringert and his research associates Benjamin Burse and Soaibuzzaman at Bauhaus-Universität Weimar",
+      "type": "article"
+    },
     "language": "en",
     "version": "1.0",
     "status": "published",

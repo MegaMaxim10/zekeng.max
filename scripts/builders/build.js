@@ -26,6 +26,7 @@ import {
   generateRelatedPages
 } from "./navigation.js";
 import { copyDir } from "./assets.js";
+import { readImageMeta } from "./image-meta.js";
 
 const CONTENT_DIR = "src/content";
 const OUTPUT_DIR = "public";
@@ -357,6 +358,20 @@ function collectReferencedAssetsFromHtml(html) {
       referencedPublicAssetPaths.add(assetPath);
     }
   }
+
+  // Social preview images only appear in meta tags, often as absolute URLs.
+  const siteUrl = String(portfolioConfig.seo?.siteUrl || "").trim().replace(/\/+$/, "");
+  const metaImageRegex = /<meta\s+(?:property|name)="(?:og:image|twitter:image)"\s+content="([^"]+)"/gi;
+  while ((match = metaImageRegex.exec(html)) !== null) {
+    let href = match[1];
+    if (siteUrl && href.startsWith(`${siteUrl}/`)) {
+      href = href.slice(siteUrl.length);
+    }
+    const assetPath = extractAssetPathFromHref(href);
+    if (assetPath) {
+      referencedPublicAssetPaths.add(assetPath);
+    }
+  }
 }
 
 function copyReferencedProjectAssets() {
@@ -490,11 +505,11 @@ function resolveSeo(page, outPathRelative) {
   const description = trimDescription(
     meta.description || page.json.header?.lead || siteData?.description || ""
   );
-  const image = toAbsoluteUrl(
-    social.image || meta.image || seoConfig.defaultImage || siteBranding?.favicon || "",
-    siteUrl
-  );
-  const type = social.type || seoConfig.defaultType || "website";
+  const imageSource = social.image || meta.image || seoConfig.defaultImage || siteBranding?.favicon || "";
+  const image = toAbsoluteUrl(imageSource, siteUrl);
+  const imageMeta = readImageMeta(imageSource);
+  const imageAlt = social.imageAlt || page.json.header?.image?.alt || title;
+  const type = social.type || (meta.publishedTime ? "article" : seoConfig.defaultType || "website");
   const robots = meta.robots || seoConfig.defaultRobots || "index,follow";
   const keywords = Array.isArray(meta.tags) && meta.tags.length > 0
     ? meta.tags.join(", ")
@@ -523,7 +538,19 @@ function resolveSeo(page, outPathRelative) {
   if (canonicalUrl) tags.push(`<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />`);
   tags.push(`<meta property="og:site_name" content="${escapeHtml(SITE_TITLE)}" />`);
   tags.push(`<meta property="og:locale" content="${escapeHtml(locale)}" />`);
-  if (image) tags.push(`<meta property="og:image" content="${escapeHtml(image)}" />`);
+  if (image) {
+    tags.push(`<meta property="og:image" content="${escapeHtml(image)}" />`);
+    if (/^https:\/\//i.test(image)) tags.push(`<meta property="og:image:secure_url" content="${escapeHtml(image)}" />`);
+    if (imageMeta?.mime) tags.push(`<meta property="og:image:type" content="${escapeHtml(imageMeta.mime)}" />`);
+    if (imageMeta?.width && imageMeta?.height) {
+      tags.push(`<meta property="og:image:width" content="${imageMeta.width}" />`);
+      tags.push(`<meta property="og:image:height" content="${imageMeta.height}" />`);
+    }
+    if (imageAlt) tags.push(`<meta property="og:image:alt" content="${escapeHtml(imageAlt)}" />`);
+    if (!/^https?:\/\//i.test(image)) {
+      console.warn(`[seo] ${outPathRelative}: social image "${image}" is not an absolute URL; set seo.siteUrl in portfolio-config.json so that link previews show it.`);
+    }
+  }
   if (publishedTime) tags.push(`<meta property="article:published_time" content="${escapeHtml(publishedTime)}" />`);
   if (modifiedTime) tags.push(`<meta property="article:modified_time" content="${escapeHtml(modifiedTime)}" />`);
 
@@ -531,6 +558,7 @@ function resolveSeo(page, outPathRelative) {
   tags.push(`<meta name="twitter:title" content="${escapeHtml(social.title || title)}" />`);
   if (description) tags.push(`<meta name="twitter:description" content="${escapeHtml(social.description || description)}" />`);
   if (image) tags.push(`<meta name="twitter:image" content="${escapeHtml(image)}" />`);
+  if (image && imageAlt) tags.push(`<meta name="twitter:image:alt" content="${escapeHtml(imageAlt)}" />`);
   if (twitterHandle) tags.push(`<meta name="twitter:site" content="${escapeHtml(twitterHandle)}" />`);
 
   const webPageLd = {
@@ -541,6 +569,12 @@ function resolveSeo(page, outPathRelative) {
     description,
     url: canonicalUrl || pagePath
   };
+  if (image) {
+    webPageLd.primaryImageOfPage = image;
+  }
+  if (publishedTime) {
+    webPageLd.datePublished = publishedTime;
+  }
   if (modifiedTime) {
     webPageLd.dateModified = modifiedTime;
   }
